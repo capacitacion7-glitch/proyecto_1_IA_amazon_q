@@ -1,0 +1,15 @@
+# Archivos de configuración con secretos
+.env.local
+.env.production
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
