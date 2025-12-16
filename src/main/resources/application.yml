@@ -10,7 +10,7 @@ spring:
 
   jpa:
     hibernate:
-      ddl-auto: validate  # Flyway maneja el schema
+      ddl-auto: validate
     show-sql: false
     properties:
       hibernate:
@@ -22,12 +22,10 @@ spring:
     baseline-on-migrate: true
     locations: classpath:db/migration
 
-# Telegram Configuration
 telegram:
   bot-token: ${TELEGRAM_BOT_TOKEN:}
   api-url: https://api.telegram.org/bot
 
-# Actuator Endpoints
 management:
   endpoints:
     web:
@@ -37,12 +35,10 @@ management:
     health:
       show-details: when-authorized
 
-# Logging
 logging:
   level:
     com.example.ticketero: INFO
     org.springframework: WARN
     org.hibernate.SQL: DEBUG
-    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
   pattern:
     console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
